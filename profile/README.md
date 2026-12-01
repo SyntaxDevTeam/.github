@@ -9,7 +9,7 @@
 
 ## 🎮 What we do
 We are **SyntaxDevTeam** — we build advanced plugins for Minecraft servers running Paper/Purpur/Folia, written 100% in **Kotlin** with a focus on performance, clean code, and administrator convenience.
-
+<!--
 ## 🏆 Top plugins
 > According to [syntaxdevteam.pl](https://syntaxdevteam.pl), our flagship projects include:
 
@@ -52,7 +52,7 @@ We are **SyntaxDevTeam** — we build advanced plugins for Minecraft servers run
   [![Hangar Views](https://img.shields.io/hangar/views/LoginCoreX?style=for-the-badge)](https://hangar.papermc.io/SyntaxDevTeam/LoginCoreX)
   [![Release](https://img.shields.io/github/v/release/SyntaxDevTeam/LoginCoreX?style=for-the-badge)](https://github.com/SyntaxDevTeam/LoginCoreX/releases)
   [![Modrinth Downloads](https://img.shields.io/modrinth/dt/logincorex?style=for-the-badge&logo=modrinth&logoColor=white&label=Modrinth%20Downloads&color=00AF5C)](https://modrinth.com/plugin/logincorex)
----
+--->
 
 
 ## 🧰 Stack & principles
